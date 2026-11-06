@@ -1,5 +1,9 @@
 # 🤝 学术服务
 
+## 专业写作
+
+- **Ling Y**. [Engineering better health: Merging engineering and clinical care to redefine healthcare delivery](https://doi.org/10.1287/orms.2026.03.29n) [工程赋能健康：融合工程学与临床诊疗以重塑医疗服务模式]. *OR/MS Today*, November 5, 2026.
+
 ## 学术任职
 
 - 斯坦福大学管理科学与工程系 研究生升学准备项目(GRAD) 导师 (10/2026-至今)

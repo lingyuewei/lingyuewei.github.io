@@ -2,6 +2,7 @@
 
 ## 口头报告
 
+- **Modeling longitudinal mammography adherence with behavioral generative agents [基于生成式行为智能体的乳腺X线摄影筛查依从性纵向建模].** 运筹学与管理学研究协会医疗健康大会. 旧金山, 美国. (11/2026)
 - **A generative agent framework to simulate behaviorally realistic cancer screening trajectories [用于模拟行为真实的癌症筛查轨迹的生成式智能体框架].** 运筹学与管理学研究协会医疗健康大会. 罗利, 美国. (07/2026)
 - **Evaluating housing-based interventions for people experiencing homelessness and opioid use disorder in California: A microsimulation model [基于微观模拟模型评估加利福尼亚州无家可归且患有阿片类药物使用障碍人群的住房干预措施].** 运筹学与管理学研究协会医疗健康大会. 罗利, 美国. (07/2026)
 - **利用血药浓度优化急性敌草快中毒的体外净化治疗：一项多中心回顾性队列研究.** 全国中毒控制学术交流会议. 昆明. (07/2026)
