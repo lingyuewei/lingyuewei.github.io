@@ -10,14 +10,17 @@
   - 相关报道：[COIOS](https://www.coios.me/housing-for-homeless-californians-with-opioid-use-disorder/)。
 
 ## 期刊论文
-
-- Liu C, Yi T, Jing X<sup>&#42;</sup>, <strong>Ling Y<sup>&#42;</sup></strong>. [An MMD-weighted ensemble for multi-source cross-domain intrusion detection in heterogeneous IoT systems](https://doi.org/10.1038/s41598-026-75843-z) [面向异构物联网系统多源跨域入侵检测的MMD加权集成方法]. *Scientific Reports*, 2026, 16, 37221.
-  - 本研究旨在构建一种MMD加权集成框架，通过整合多个源域的信息，提高异构物联网系统中跨域入侵检测的性能。
+- **Ling Y**, Zhou S, Qi J, Zhou C, Wang X, Ma J, Zhang Z, Sun H. [Advances in acute poisoning and clinical toxicology](https://doi.org/10.1515/mr-2026-0070) [急性中毒与临床毒理学研究进展]. Medical Review, 2026.
+  - 本综述总结了急性中毒与临床毒理学领域的研究进展，涵盖预防、监测、诊断、风险分层、治疗与康复等环节。
+  - 本综述提出了贯穿中毒防治全过程的框架，将预防与毒物警戒、个体化急性期救治、康复及再次中毒预防相衔接。
 
 - <strong>Ling Y<sup>#,&#42;</sup></strong>, Shahmoon E<sup>#</sup>, Brandeau ML, Yamin D. [Missing data imputation for wearable time series](https://doi.org/10.1038/s41598-026-71659-z) [可穿戴设备时间序列数据的缺失值插补]. *Scientific Reports*, 2026.
   - 本研究旨在开发一种适用于可穿戴设备时间序列的缺失值插补方法，同时考虑生理观测数据与缺失模式中的周期性结构。
   - 本研究构建了一个周期性多尺度建模框架，通过识别相关周期，并整合多个时间尺度的信息对缺失值进行估计。
   - 该方法在智能手表心率数据中提高了缺失值插补性能，并为具有结构化缺失模式的健康时间序列数据提供了具有推广性的分析框架。
+
+- Liu C, Yi T, Jing X<sup>&#42;</sup>, <strong>Ling Y<sup>&#42;</sup></strong>. [An MMD-weighted ensemble for multi-source cross-domain intrusion detection in heterogeneous IoT systems](https://doi.org/10.1038/s41598-026-75843-z) [面向异构物联网系统多源跨域入侵检测的MMD加权集成方法]. *Scientific Reports*, 2026, 16, 37221.
+  - 本研究旨在构建一种MMD加权集成框架，通过整合多个源域的信息，提高异构物联网系统中跨域入侵检测的性能。
 
 - Jing X, **Ling Y**, Jing R, Guo F, Yin F, Huang D, Zhang L, Yan X, Shui T. [Non-linear effects and lag patterns of eco-environmental factors on scrub typhus: A spatiotemporal analysis in Yunnan, China, 2015–2022](https://doi.org/10.1186/s13071-026-07547-2) [生态环境因素对恙虫病的非线性效应及滞后模式：基于中国云南省2015–2022年的时空分析]. *Parasites & Vectors*, 2026, 19, 404.
   - 本研究旨在分析云南省生态环境因素与恙虫病发病之间的非线性关系、滞后效应及其时空异质性。
