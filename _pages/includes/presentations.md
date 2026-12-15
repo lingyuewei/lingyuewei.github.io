@@ -2,13 +2,13 @@
 
 ## 口头报告
 
-- **Modeling longitudinal mammography adherence with behavioral generative agents [基于生成式行为智能体的乳腺X线摄影筛查依从性纵向建模].** 运筹学与管理学研究协会医疗健康大会. 旧金山, 美国. (11/2026)
-- **A generative agent framework to simulate behaviorally realistic cancer screening trajectories [用于模拟行为真实的癌症筛查轨迹的生成式智能体框架].** 运筹学与管理学研究协会医疗健康大会. 罗利, 美国. (07/2026)
-- **Evaluating housing-based interventions for people experiencing homelessness and opioid use disorder in California: A microsimulation model [基于微观模拟模型评估加利福尼亚州无家可归且患有阿片类药物使用障碍人群的住房干预措施].** 运筹学与管理学研究协会医疗健康大会. 罗利, 美国. (07/2026)
+- **Modeling longitudinal mammography adherence with behavioral generative agents [基于生成式行为智能体的乳腺X线摄影筛查依从性纵向建模].** 运筹学与管理学研究学会年会. 旧金山, 美国. (11/2026)
+- **A generative agent framework to simulate behaviorally realistic cancer screening trajectories [用于模拟行为真实的癌症筛查轨迹的生成式智能体框架].** 运筹学与管理学研究学会医疗健康大会. 罗利, 美国. (07/2026)
+- **Evaluating housing-based interventions for people experiencing homelessness and opioid use disorder in California: A microsimulation model [基于微观模拟模型评估加利福尼亚州无家可归且患有阿片类药物使用障碍人群的住房干预措施].** 运筹学与管理学研究学会医疗健康大会. 罗利, 美国. (07/2026)
 - **利用血药浓度优化急性敌草快中毒的体外净化治疗：一项多中心回顾性队列研究.** 全国中毒控制学术交流会议. 昆明. (07/2026)
 - **Evaluating housing-based interventions for people experiencing homelessness and opioid use disorder in California: A microsimulation model [基于微观模拟模型评估加利福尼亚州无家可归且患有阿片类药物使用障碍人群的住房干预措施].** 落基山中毒与药物安全中心. 丹佛, 美国. (05/2026)
 - **Risk stratification and heterogeneity for organ damage in acute diquat poisoning: A multi-center cohort study [急性敌草快中毒器官损伤的风险分层和异质性：一项多中心队列研究].** 美国胸科学会年会. 奥兰多, 美国. (05/2026)
-- **Improving imputation of missing data in time series through multi-scale modeling of periodicity: A smartwatch application [通过多尺度周期性建模改进时间序列中的缺失数据插补：以智能手表应用为例].** 运筹学与管理学研究协会年会. 亚特兰大, 美国. (10/2025)
+- **Improving imputation of missing data in time series through multi-scale modeling of periodicity: A smartwatch application [通过多尺度周期性建模改进时间序列中的缺失数据插补：以智能手表应用为例].** 运筹学与管理学研究学会年会. 亚特兰大, 美国. (10/2025)
 - **江苏省中毒医学多中心研究成果汇报.** 江苏省医学会中毒学学术会议. 南京. (07/2025)
 - **Overview on prospective and performance-oriented payment systems for health services [医疗服务预付制和绩效导向型支付体系概述].** 国际物理与康复医学学会世界大会. 悉尼, 澳大利亚. (06/2024)
 
