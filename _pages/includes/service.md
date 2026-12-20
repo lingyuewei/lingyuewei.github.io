@@ -6,56 +6,54 @@
 
 ## 学术任职
 
-- 斯坦福大学管理科学与工程系 研究生升学准备项目(GRAD) 导师 (10/2026-至今)
-- 斯坦福大学医学院流行病学与人口健康系 学生大使 (09/2026-至今)
 - 运筹学与管理科学学会(INFORMS)《OR/MS Tomorrow》编委 (05/2026-至今)
 - 运筹学与管理科学学会(INFORMS)健康应用学会(HAS) 学生联络员 (01/2026-至今)
+- 斯坦福大学医学院流行病学与人口健康系 学生大使 (09/2026-02/2027)
+- 斯坦福大学管理科学与工程系 硕士项目 招生评审官 (2024 & 2025 & 2026)
+- 斯坦福大学管理科学与工程系 研究生升学准备项目(GRAD) 导师 (10/2026-12/2026)
 - 斯坦福大学 女性数学指导项目(SWIMM) 导师 (09/2023-08/2026)
-- 斯坦福大学管理科学与工程系 硕士项目 招生评审官 (2024 & 2025)
 
 ## 期刊审稿
 
-- npj Digital Medicine
-- BMC Public Health
+- American Journal of Public Health
+- Artificial Intelligence in Medical Imaging
+- Atmospheric Environment
 - BMC Anesthesiology
-- BMC Infectious Diseases
 - BMC Emergency Medicine
+- BMC Infectious Diseases
 - BMC Medical Informatics and Decision Making
-- The Gerontologist
-- Informatics and Health
-- Preventive Medicine Reports
-- Nursing Research and Practice
+- BMC Public Health
+- Chemosphere
+- Clinical Pharmacology: Advances and Applications
 - European Journal of Medical Research
-- Journal of Multidisciplinary Healthcare
 - Frontiers in Medicine
 - Frontiers in Pediatrics
-- Frontiers in Toxicology
 - Frontiers in Pharmacology
-- World Journal of Virology
-- World Journal of Psychiatry
-- World Journal of Methodology
+- Frontiers in Toxicology
+- Indonesian Journal of Electrical Engineering and Computer Science
+- Informatics and Health
+- Journal of Multidisciplinary Healthcare
+- Neuroscience
+- npj Digital Medicine
+- Nursing Research and Practice
+- Preventive Medicine Reports
+- Scientific Reports
+- The Gerontologist
+- The Journal of Supercomputing
 - World Journal of Clinical Cases
 - World Journal of Gastroenterology
-- World Journal of Gastrointestinal Surgery
 - World Journal of Gastrointestinal Oncology
-- Chemosphere
-- Scientific Reports
-- Atmospheric Environment
-- The Journal of Supercomputing
-- Artificial Intelligence in Medical Imaging
-- Indonesian Journal of Electrical Engineering and Computer Science
-
-
+- World Journal of Gastrointestinal Surgery
+- World Journal of Methodology
+- World Journal of Psychiatry
+- World Journal of Virology
 
 ## 会议论文审稿
 
 - 2025 International Conference on Machine Learning (ICML)
 - 2024 Conference on Neural Information Processing Systems (NeurIPS)
 
-
-
 ## 会议摘要审稿
 
 - 2026 International Society for Pharmacoeconomics and Outcomes Research (ISPOR)
 - 2026 Society for Medical Decision Making (SMDM) Annual Meeting
-
