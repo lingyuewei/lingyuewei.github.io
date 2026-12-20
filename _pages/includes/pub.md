@@ -10,7 +10,7 @@
   - 相关报道：[COIOS](https://www.coios.me/housing-for-homeless-californians-with-opioid-use-disorder/)。
 
 ## 期刊论文
-- **Ling Y**, Zhou S, Qi J, Zhou C, Wang X, Ma J, Zhang Z, Sun H. [Advances in acute poisoning and clinical toxicology](https://doi.org/10.1515/mr-2026-0070) [急性中毒与临床毒理学研究进展]. Medical Review, 2026.
+- **Ling Y**, Zhou S, Qi J, Zhou C, Wang X, Ma J, Zhang Z, Sun H. [Advances in acute poisoning and clinical toxicology](https://doi.org/10.1515/mr-2026-0070) [急性中毒与临床毒理学研究进展]. *Medical Review*, 2026.
   - 本综述总结了急性中毒与临床毒理学领域的研究进展，涵盖预防、监测、诊断、风险分层、治疗与康复等环节。
   - 本综述提出了贯穿中毒防治全过程的框架，将预防与毒物警戒、个体化急性期救治、康复及再次中毒预防相衔接。
 
