@@ -32,6 +32,8 @@
 - Frontiers in Toxicology
 - Indonesian Journal of Electrical Engineering and Computer Science
 - Informatics and Health
+- International Journal of Adaptive Control and Signal Processing
+- International Journal of Emergency Medicine
 - Journal of Multidisciplinary Healthcare
 - Neuroscience
 - npj Digital Medicine
