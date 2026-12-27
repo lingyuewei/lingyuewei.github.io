@@ -21,6 +21,7 @@
   - 本研究旨在开发一种适用于可穿戴设备时间序列的缺失值插补方法，同时考虑生理观测数据与缺失模式中的周期性结构。
   - 本研究构建了一个周期性多尺度建模框架，通过识别相关周期，并整合多个时间尺度的信息对缺失值进行估计。
   - 该方法在智能手表心率数据中提高了缺失值插补性能，并为具有结构化缺失模式的健康时间序列数据提供了具有推广性的分析框架。
+  - 该方法已提供[开源Python实现](https://github.com/eeddaann/pmsi)，并已向时间序列机器学习库PyPOTS提交[代码集成请求](https://github.com/WenjieDu/PyPOTS/pull/1018)，目前处于代码审查阶段。
 
 - Jing X, **Ling Y**, Jing R, Guo F, Yin F, Huang D, Zhang L, Yan X, Shui T. [Non-linear effects and lag patterns of eco-environmental factors on scrub typhus: A spatiotemporal analysis in Yunnan, China, 2015–2022](https://doi.org/10.1186/s13071-026-07547-2) [生态环境因素对恙虫病的非线性效应及滞后模式：基于中国云南省2015–2022年的时空分析]. *Parasites & Vectors*, 2026, 19, 404.
   - 本研究旨在分析云南省生态环境因素与恙虫病发病之间的非线性关系、滞后效应及其时空异质性。
