@@ -10,6 +10,11 @@
   - 相关报道：[COIOS](https://www.coios.me/housing-for-homeless-californians-with-opioid-use-disorder/)。
 
 ## 期刊论文
+
+- Qin H<sup>#</sup>, **Ling Y<sup>#</sup>**, Jing X, Shi A, Zha Y, Fu Y, Zheng F, Shui T, Yan X. [Global, regional, and national burden of substance use disorder in 204 countries and territories, 1990–2021: A systematic analysis for the Global Burden of Disease Study 2021](https://doi.org/10.1016/j.abrep.2026.100780) [1990–2021年204个国家和地区物质使用障碍的全球、区域及国家疾病负担：基于2021年全球疾病负担研究的系统分析]. *Addictive Behaviors Reports*, 2026.
+  - 本研究旨在基于2021年全球疾病负担研究数据，分析1990–2021年204个国家和地区物质使用障碍疾病负担的时间变化与地理差异。 
+  - 研究发现，物质使用障碍的全球年龄标准化发病率、死亡率及DALY率总体下降，而药物使用障碍的年龄标准化死亡率及DALY率呈上升趋势，其中阿片类和可卡因使用障碍的负担增长尤为突出。这一趋势分化提示，应根据不同物质类别的疾病负担确定预防与治疗的优先重点。
+
 - **Ling Y**, Zhou S, Qi J, Zhou C, Wang X, Ma J, Zhang Z, Sun H. [Advances in acute poisoning and clinical toxicology](https://doi.org/10.1515/mr-2026-0070) [急性中毒与临床毒理学研究进展]. *Medical Review*, 2026.
   - 本综述总结了急性中毒与临床毒理学领域的研究进展，涵盖预防、监测、诊断、风险分层、治疗与康复等环节。
   - 本综述提出了贯穿中毒防治全过程的框架，将预防与毒物警戒、个体化急性期救治、康复及再次中毒预防相衔接。
