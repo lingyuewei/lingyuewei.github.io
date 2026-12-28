@@ -2,6 +2,7 @@
 
 ## 专业写作
 
+- McNealey A, **Ling Y**. [Double machine learning: Teaching algorithms to tell cause from correlation](https://www.informs.org/content/download/438992/4934362/version/1/file/ORMS_TMW_FW26.pdf#page=6) [双重机器学习：让算法学会区分因果与相关]. *OR/MS Tomorrow*, Fall–Winter 2026, 13(2), 6–9.
 - **Ling Y**. [Engineering better health: Merging engineering and clinical care to redefine healthcare delivery](https://doi.org/10.1287/orms.2026.03.29n) [工程赋能健康：融合工程学与临床诊疗以重塑医疗服务模式]. *OR/MS Today*, November 5, 2026.
 
 ## 学术任职
